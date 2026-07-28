@@ -12,45 +12,45 @@
     <section>  
         <!-- DADOS PESSOAIS -->
         <form action="" method="get">
-            <!-- <fieldset>
+            <fieldset>
                 <legend>Dados Pessoais</legend>
                 <label for="userName">Digite seu nome:</label>
-                <input type="text" name= "userName" required> 
+                <input id="userName" type="text" name= "userName" required> 
                 <br>
                 <label for="userAge">Digite sua idade:</label>  
-                <input type="number" name="userAge" min="12" max="100" required>
+                <input id="userAge" type="number" name="userAge" min="12" max="100" required>
                 <br>    
                 <label for="birthDate">Digite sua data de nascimento:</label>
-                <input type="date" name="birthDate">
+                <input id="birthDate" type="date" name="birthDate">
                 <br>
                 <label for="userEmail">Digite seu email:</label>
-                <input type="email" name="userEmail" required>
+                <input id="userEmail" type="email" name="userEmail" required>
                 <br>
                 <label for="userPhone">Digite seu telefone:</label>
-                <input type="tel" name="userPhone" pattern="[0-9]{11}" placeholder="Ex: 11999999999">
+                <input id="userPhone" type="tel" name="userPhone" pattern="[0-9]{11}" placeholder="Ex: 11999999999">
                 <br>
                 <label for="userImage">Upload de foto:</label>
-                <input type="file" accept="image/*" name="userImage" required>
-            </fieldset> -->
+                <input id="userImage" type="file" accept="image/*" name="userImage" required>
+            </fieldset> 
             
 
             <fieldset> 
                 <legend>Perfil</legend>
 
                 <p>Gênero:</p>
-                <input type= "radio" name="userGender" value="masculino" required> 
-                <label for="userGender">Masculino</label>
+                <input id="userGenderMasculino" type= "radio" name="userGender" value="masculino" required> 
+                <label for="userGenderMasculino">Masculino</label>
 
-                <input type= "radio" name="userGender" value="feminino" required> 
-                <label for="userGender">Feminino</label>
+                <input id="userGenderFeminino" type= "radio" name="userGender" value="feminino" required> 
+                <label for="userGenderFeminino">Feminino</label>
 
-                <input type= "radio" name="userGender" value="nao_informar" required> 
-                <label for="userGender">Prefiro não informar</label>
+                <input id="userGenderNaoInformar" type= "radio" name="userGender" value="nao_informar" required> 
+                <label for="userGenderNaoInformar">Prefiro não informar</label>
                 <br>
 
 
                 <label for="userMaritalStatus">Estado Civil:</label>
-                <select>
+                <select id="userMaritalStatus" name="userMaritalStatus">
                     <optgroup label="Escolha uma opção">
                         <option value="notInformed">Selecione...</option>
                         <option value="Casado">Casado</option>
@@ -63,7 +63,7 @@
                 <br>
 
                 <label for="userState">Estado:</label>
-                <select name="userState" required>
+                <select id="userState" name="userState" required>
                     <option value="">Selecione...</option>
                     <option value="AC">Acre</option>
                     <option value="AL">Alagoas</option>
@@ -99,7 +99,43 @@
                 <input type="text" name="userCity" required>
 
 
+            </fieldset> 
+
+            <fieldset>
+                <legend>Hábitos</legend>
+
+                <p>Redes Sociais:</p>
+                <input id="socialInstagram" type="checkbox" name="social" value="instagram"> 
+                <label for="socialInstagram">Instagram</label>
+                <br>
+                <input id="socialFacebook" type="checkbox" name="social" value="facebook"> 
+                <label for="socialFacebook">Facebook</label>
+                <br>
+                <input id="socialLinkedIn" type="checkbox" name="social" value="linkedin"> 
+                <label for="socialLinkedIn">LinkedIn</label>
+                <br>
+                <input id="socialX" type="checkbox" name="social" value="x"> 
+                <label for="socialX">X (Twitter)</label>
+                <br>
+
+                <label for="musicStyle">Qual seu estilo musical favorito?</label>
+                <input list="musicOptions" id="musicStyle" type="text" name="musicStyle">
+                <datalist id="musicOptions">
+                    <option value="Pop"></option>
+                    <option value="Rock"></option>
+                    <option value="Sertanejo"></option>
+                    <option value="Funk"></option>
+                    <option value="MPB"></option>
+                    <option value="Eletrônica"></option>
+                </datalist>
+                <br>
+
+                <label for="favoriteColor">Qual sua cor favorita?</label>
+                <input id="favoriteColor" type="color" name="favoriteColor">
+                
             </fieldset>
+
+           
 
             <br>
             <button type="submit">Enviar</button>   
