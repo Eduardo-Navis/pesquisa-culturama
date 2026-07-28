@@ -132,10 +132,30 @@
 
                 <label for="favoriteColor">Qual sua cor favorita?</label>
                 <input id="favoriteColor" type="color" name="favoriteColor">
-                
-            </fieldset>
 
-           
+            </fieldset>
+            <br>
+
+            <fieldset>
+                <legend>Opiniões</legend>
+                <label for="userOpinion">Deixe sua opinião sobre a Pesquisa:</label>
+                <br>
+                <input type="radio" id="opinionOtima" name="userOpinionType" value="otima" required>
+                <label for="opinionOtima">Ótima</label>
+                <br>
+                <input type="radio" id="opinionBoa" name="userOpinionType" value="boa" required>
+                <label for="opinionBoa">Boa</label>
+                <br>
+                <input type="radio" id="opinionRegular" name="userOpinionType" value="regular" required>
+                <label for="opinionRegular">Regular</label>
+                <br>
+                <input type="radio" id="opinionRuim" name="userOpinionType" value="ruim" required>
+                <label for="opinionRuim">Ruim</label>
+                <br>
+                <label for="userOpinion">Deixe um comentário:</label>
+                <br>
+                <textarea id="userOpinion" name="userOpinion" rows="3" cols="40"></textarea>
+            </fieldset>
 
             <br>
             <button type="submit">Enviar</button>   
