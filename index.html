@@ -63,7 +63,7 @@
                 <br>
 
                 <label for="userState">Estado:</label>
-                <select name="userState" required>
+                <select id="userState" name="userState" required>
                     <option value="">Selecione...</option>
                     <option value="AC">Acre</option>
                     <option value="AL">Alagoas</option>
@@ -116,7 +116,21 @@
                 <br>
                 <input id="socialX" type="checkbox" name="social" value="x"> 
                 <label for="socialX">X (Twitter)</label>
+                <br>
+
+                <label for="musicStyle">Qual seu estilo musical favorito?</label>
+                <input list="musicOptions" id="musicStyle" type="text" name="musicStyle">
+                <datalist id="musicOptions">
+                    <option value="Pop"></option>
+                    <option value="Rock"></option>
+                    <option value="Sertanejo"></option>
+                    <option value="Funk"></option>
+                    <option value="MPB"></option>
+                    <option value="Eletrônica"></option>
+                </datalist>
             </fieldset>
+
+           
 
             <br>
             <button type="submit">Enviar</button>   
